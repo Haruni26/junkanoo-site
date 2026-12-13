@@ -1,11 +1,15 @@
+import { ArrowUp } from "lucide-react";
+
 export default function Footer() {
   return (
-    <div className="bg-black">
-      <p className="text-xs md:text-sm text-center text-white p-6">
-        &copy; 2026 Aaron Seymour - All rights reserved <br />
-        This site is just for demonstration purposes and a fun and creative
-        project to showcase my skill and my love for my culture.
-      </p>
-    </div>
+    <footer>
+      <div className="spread">
+        <div>
+          <p>© 2026 Aaron Seymour · All rights reserved</p>
+          <p>A personal project celebrating my Bahamian culture.</p>
+        </div>
+        <a href="#" className="label">Back to top <ArrowUp size={16} /></a>
+      </div>
+    </footer>
   );
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import { useState } from "react";
 import Image from "next/image";
 import Header from "./components/header";
@@ -87,9 +87,7 @@ export default function Home() {
               A Beautiful Display of Creativity
             </h2>
             <p className="text-lg text-neutral-600 leading-relaxed mb-6">
-              Junkanoo is a treasured Bahamian tradition. Scaling back from the
-              colonial era and having its roots across the West Indies and West
-              Africa. Colourful costumes, rhythmic music, and dance.
+              Junkanoo is a treasured Bahamian tradition. With roots in West Africa and the West Indies, it brings colourful costumes, rhythmic music, and dance to the streets.
             </p>
             <p className="text-lg sm:text-md md:text-lg text-neutral-600 leading-relaxed">
               In the Bahamas, Junkanoo takes place on Boxing Day, New
@@ -97,9 +95,9 @@ export default function Home() {
               the islands.
             </p>
           </div>
-          <div className="aspect-4/5 bg-neutral-100 rounded-3xl overflow-hidden relative shadow-2xl">
+          <div className="aspect-4/5 bg-neutral-100 rounded-lg overflow-hidden relative">
             <Image
-              src="/images/float.jpeg"
+              src="/images/float.jpeg" sizes="(min-width: 768px) 45vw, 95vw"
               alt="Image of a Junkanoo Float"
               fill
               className="object-cover"
